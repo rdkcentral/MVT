@@ -21,6 +21,14 @@
 
 #
 
+# v2.29.0 (2026-12-01)
+
+### [ [1c652ed](https://github.com/rdkcentral/MVT/commit/1c652ed) ] RDKMVE-2767 correct stray in patches
+
+### [ [2fd47f3](https://github.com/rdkcentral/MVT/commit/2fd47f3) ] RDKMVE-2767 add missing roboto resource
+
+### [ [09ed3be](https://github.com/rdkcentral/MVT/commit/09ed3be) ] RDKMVE-2767 js_mse_eme patches switch to quilt
+
 # v2.28.0 (2026-07-14)
 
 ### [ [1c652ed](https://github.com/rdkcentral/MVT/commit/1c652ed) ] Add back button to system fonts test
