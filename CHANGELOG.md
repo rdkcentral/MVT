@@ -21,9 +21,9 @@
 
 #
 
-# v2.29.0 (2026-12-01)
+# v2.29.0 (2026-12-03)
 
-### [ [1c652ed](https://github.com/rdkcentral/MVT/commit/1c652ed) ] RDKMVE-2767 correct stray in patches
+### [ [266ddc5](https://github.com/rdkcentral/MVT/commit/266ddc5) ] RDKMVE-2767 correct stray in patches
 
 ### [ [2fd47f3](https://github.com/rdkcentral/MVT/commit/2fd47f3) ] RDKMVE-2767 add missing roboto resource
 
